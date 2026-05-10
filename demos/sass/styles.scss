@@ -1,0 +1,21 @@
+$spacing: 16px;
+$color: #3498db;
+
+@mixin card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card  { 
+  @include card; background: $color;
+  .title  { font-size: $spacing * 1.5; }
+  .button { padding: calc($spacing / 2); }
+}
+
+.modal { 
+  @include card; background: darken($color, 10%); 
+}
+
